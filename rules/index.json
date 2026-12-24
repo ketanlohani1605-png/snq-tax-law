@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "files": [
+  {
+   "id": "2026-27",
+   "rev": 2
+  },
+  {
+   "id": "2025-26",
+   "rev": 2
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-23",
+   "text": "First rules files: Tax Year 2026-27 (Income-tax Act, 2025 with the Finance Act, 2026) and FY 2025-26 (Income-tax Act, 1961).",
+   "hg": "Pehle niyam: Tax Year 2026-27 (naya Income-tax Act, 2025) aur 2025-26 (purana kanoon, 1961).",
+   "hi": "पहले नियम: Tax Year 2026-27 (नया Income-tax Act, 2025) और 2025-26 (पुराना कानून, 1961)।"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "From now on about 90 figures of these rules are looked up in the text of the Income-tax Act every day, and move with it.",
+   "hg": "Ab in niyamon ke lagbhag 90 aankde roz Income-tax Act ke text me dekhe jate hain, aur uske saath badalte hain.",
+   "hi": "अब इन नियमों के लगभग 90 आँकड़े रोज़ इनकम टैक्स कानून के टेक्स्ट में देखे जाते हैं, और उसके साथ बदलते हैं।"
+  }
+ ]
+}

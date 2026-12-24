@@ -1,0 +1,632 @@
+{
+ "schema": 1,
+ "id": "2025-26",
+ "rev": 2,
+ "name": "Financial Year 2025-26",
+ "short": "FY 2025-26",
+ "also": "income of 1 April 2025 to 31 March 2026, Assessment Year 2026-27",
+ "act": "1961",
+ "actName": "Income-tax Act, 1961",
+ "start": "2025-04-01",
+ "end": "2026-03-31",
+ "status": "closed",
+ "verified": "2026-12-23",
+ "basis": "Income-tax Act, 1961 as amended by the Finance Act, 2025 and the Finance Act, 2026 (rates and dates for Assessment Year 2026-27)",
+ "new": {
+  "slabs": [
+   [
+    0,
+    0
+   ],
+   [
+    400000,
+    5
+   ],
+   [
+    800000,
+    10
+   ],
+   [
+    1200000,
+    15
+   ],
+   [
+    1600000,
+    20
+   ],
+   [
+    2000000,
+    25
+   ],
+   [
+    2400000,
+    30
+   ]
+  ],
+  "rebate": {
+   "upto": 1200000,
+   "max": 60000,
+   "marginal": true,
+   "onSpecial": false
+  },
+  "surcharge": [
+   [
+    5000000,
+    10
+   ],
+   [
+    10000000,
+    15
+   ],
+   [
+    20000000,
+    25
+   ]
+  ],
+  "stdDeduction": 75000,
+  "familyPensionMax": 25000,
+  "npsEmployerPct": 14
+ },
+ "old": {
+  "slabs": {
+   "below60": [
+    [
+     0,
+     0
+    ],
+    [
+     250000,
+     5
+    ],
+    [
+     500000,
+     20
+    ],
+    [
+     1000000,
+     30
+    ]
+   ],
+   "60to79": [
+    [
+     0,
+     0
+    ],
+    [
+     300000,
+     5
+    ],
+    [
+     500000,
+     20
+    ],
+    [
+     1000000,
+     30
+    ]
+   ],
+   "80plus": [
+    [
+     0,
+     0
+    ],
+    [
+     500000,
+     20
+    ],
+    [
+     1000000,
+     30
+    ]
+   ]
+  },
+  "rebate": {
+   "upto": 500000,
+   "max": 12500,
+   "marginal": false,
+   "onSpecial": true
+  },
+  "surcharge": [
+   [
+    5000000,
+    10
+   ],
+   [
+    10000000,
+    15
+   ],
+   [
+    20000000,
+    25
+   ],
+   [
+    50000000,
+    37
+   ]
+  ],
+  "stdDeduction": 50000,
+  "familyPensionMax": 15000,
+  "npsEmployerPct": 10,
+  "npsEmployerPctGovt": 14
+ },
+ "cessPct": 4,
+ "surchargeCapPct": 15,
+ "agriFloor": 5000,
+ "special": {
+  "stcgEquityPct": 20,
+  "ltcgEquityPct": 12.5,
+  "ltcgEquityExempt": 125000,
+  "ltcgOtherPct": 12.5,
+  "landIndexedPct": 20,
+  "landIndexedBoughtBefore": "2024-07-23",
+  "lotteryPct": 30,
+  "onlineGamePct": 30,
+  "cryptoPct": 30,
+  "unexplainedPct": 60,
+  "unexplainedSurchargePct": 25,
+  "newHouseMax": 100000000,
+  "bondsMax": 5000000
+ },
+ "holding": {
+  "listedMonths": 12,
+  "otherMonths": 24,
+  "debtFundSlabFrom": "2023-04-01",
+  "grandfatherBefore": "2018-02-01"
+ },
+ "buyback": {
+  "as": "dividend"
+ },
+ "sgbRedemption": "all-individuals",
+ "dividendInterestPct": 20,
+ "house": {
+  "stdPct": 30,
+  "selfInterestMax": 200000,
+  "lossAgainstOtherMax": 200000,
+  "selfHouses": 2
+ },
+ "loss": {
+  "businessYears": 8,
+  "speculationYears": 4,
+  "capitalYears": 8,
+  "houseYears": 8
+ },
+ "exempt": {
+  "policyPremium": 500000,
+  "ulipPremium": 250000,
+  "policyPct": 10,
+  "pfYears": 5,
+  "pfOwn": 250000,
+  "gratuity": 2000000,
+  "leave": 2500000
+ },
+ "presumptive": {
+  "business": {
+   "limit": 20000000,
+   "limitDigital": 30000000,
+   "cashPctMax": 5,
+   "digitalPct": 6,
+   "otherPct": 8
+  },
+  "profession": {
+   "limit": 5000000,
+   "limitDigital": 7500000,
+   "pct": 50
+  },
+  "goods": {
+   "perMonth": 7500,
+   "perTon": 1000,
+   "max": 10,
+   "heavyKg": 12000
+  },
+  "lowerProfitNeedsAudit": false
+ },
+ "audit": {
+  "business": 10000000,
+  "businessDigital": 100000000,
+  "profession": 5000000,
+  "cashPctMax": 5
+ },
+ "books": {
+  "income": 250000,
+  "turnover": 2500000,
+  "firmIncome": 120000,
+  "firmTurnover": 1000000
+ },
+ "firm": {
+  "pct": 30,
+  "surcharge": [
+   [
+    10000000,
+    12
+   ]
+  ],
+  "payFirst": 600000,
+  "payFirstPct": 90,
+  "payFirstMin": 300000,
+  "payRestPct": 60,
+  "interestPct": 12
+ },
+ "company": {
+  "options": {
+   "22": {
+    "pct": 22,
+    "surchargeFlat": 10,
+    "mat": false
+   },
+   "15": {
+    "pct": 15,
+    "surchargeFlat": 10,
+    "mat": false
+   },
+   "25": {
+    "pct": 25,
+    "surcharge": [
+     [
+      10000000,
+      7
+     ],
+     [
+      100000000,
+      12
+     ]
+    ],
+    "mat": true
+   },
+   "30": {
+    "pct": 30,
+    "surcharge": [
+     [
+      10000000,
+      7
+     ],
+     [
+      100000000,
+      12
+     ]
+    ],
+    "mat": true
+   }
+  },
+  "matPct": 15,
+  "turnoverLimit": 4000000000,
+  "turnoverYear": "2023-24"
+ },
+ "advance": {
+  "minTax": 10000,
+  "instalments": [
+   {
+    "due": "2025-06-15",
+    "pct": 15,
+    "safePct": 12,
+    "ratePct": 3
+   },
+   {
+    "due": "2025-09-15",
+    "pct": 45,
+    "safePct": 36,
+    "ratePct": 3
+   },
+   {
+    "due": "2025-12-15",
+    "pct": 75,
+    "safePct": 75,
+    "ratePct": 3
+   },
+   {
+    "due": "2026-03-15",
+    "pct": 100,
+    "safePct": 100,
+    "ratePct": 1
+   }
+  ],
+  "seniorExempt": true
+ },
+ "interest": {
+  "aPct": 1,
+  "bPct": 1,
+  "bFloorPct": 90
+ },
+ "lateFee": {
+  "high": 5000,
+  "low": 1000,
+  "lowUpto": 500000
+ },
+ "revisedFee": {
+  "high": 5000,
+  "low": 1000,
+  "lowUpto": 500000,
+  "after": "2026-12-31"
+ },
+ "auditFee": {
+  "note": "0.5% of turnover, up to 1,50,000 (section 271B)"
+ },
+ "dates": {
+  "other": "2026-07-31",
+  "business": "2026-08-31",
+  "audit": "2026-11-21",
+  "auditReport": "2026-10-21",
+  "belated": "2026-12-31",
+  "revised": "2027-03-31",
+  "updated": "2031-03-31"
+ },
+ "updatedReturnPct": [
+  25,
+  50,
+  60,
+  70
+ ],
+ "deductions": {
+  "c80": 150000,
+  "nps1b": 50000,
+  "d80Self": 25000,
+  "d80Senior": 50000,
+  "d80Check": 5000,
+  "dd80": 75000,
+  "dd80Severe": 125000,
+  "ddb80": 40000,
+  "ddb80Senior": 100000,
+  "ee80": 50000,
+  "eea80": 150000,
+  "eeb80": 150000,
+  "tta80": 10000,
+  "ttb80": 50000,
+  "u80": 75000,
+  "u80Severe": 125000,
+  "gg80Month": 5000
+ },
+ "hra": {
+  "cities": [
+   "Mumbai",
+   "Delhi",
+   "Kolkata",
+   "Chennai"
+  ],
+  "cityPct": 50,
+  "otherPct": 40
+ },
+ "allowances": {
+  "childEducationMonth": 100,
+  "childHostelMonth": 300,
+  "children": 2
+ },
+ "cii": {
+  "2001-02": 100,
+  "2002-03": 105,
+  "2003-04": 109,
+  "2004-05": 113,
+  "2005-06": 117,
+  "2006-07": 122,
+  "2007-08": 129,
+  "2008-09": 137,
+  "2009-10": 148,
+  "2010-11": 167,
+  "2011-12": 184,
+  "2012-13": 200,
+  "2013-14": 220,
+  "2014-15": 240,
+  "2015-16": 254,
+  "2016-17": 264,
+  "2017-18": 272,
+  "2018-19": 280,
+  "2019-20": 289,
+  "2020-21": 301,
+  "2021-22": 317,
+  "2022-23": 331,
+  "2023-24": 348,
+  "2024-25": 363,
+  "2025-26": 376
+ },
+ "charges": {
+  "gstPct": 18,
+  "sebiPerCrore": 10,
+  "segments": {
+   "delivery": {
+    "name": "Equity delivery",
+    "sttBuy": 0.1,
+    "sttSell": 0.1,
+    "stampBuy": 0.015,
+    "nse": 0.00297,
+    "bse": 0.00375
+   },
+   "intraday": {
+    "name": "Equity intraday",
+    "sttBuy": 0,
+    "sttSell": 0.025,
+    "stampBuy": 0.003,
+    "nse": 0.00297,
+    "bse": 0.00375
+   },
+   "futures": {
+    "name": "Equity futures",
+    "sttBuy": 0,
+    "sttSell": 0.02,
+    "stampBuy": 0.002,
+    "nse": 0.00173,
+    "bse": 0
+   },
+   "options": {
+    "name": "Equity options",
+    "sttBuy": 0,
+    "sttSell": 0.1,
+    "stampBuy": 0.003,
+    "nse": 0.03503,
+    "bse": 0.0325,
+    "exercisePct": 0.125
+   },
+   "commodityFutures": {
+    "name": "Commodity futures (MCX, non-agri)",
+    "sttBuy": 0,
+    "sttSell": 0.01,
+    "stampBuy": 0.002,
+    "mcx": 0.0021
+   },
+   "commodityOptions": {
+    "name": "Commodity options (MCX)",
+    "sttBuy": 0,
+    "sttSell": 0.05,
+    "stampBuy": 0.003,
+    "mcx": 0.0418
+   },
+   "currencyFutures": {
+    "name": "Currency futures",
+    "sttBuy": 0,
+    "sttSell": 0,
+    "stampBuy": 0.0001,
+    "nse": 0.00035,
+    "bse": 0.00045
+   },
+   "currencyOptions": {
+    "name": "Currency options",
+    "sttBuy": 0,
+    "sttSell": 0,
+    "stampBuy": 0.0001,
+    "nse": 0.0311,
+    "bse": 0.001
+   }
+  }
+ },
+ "sec": {
+  "newRegime": "115BAC(1A)",
+  "optOut": "115BAC(6)",
+  "rebate": "87A",
+  "surcharge": "Finance Act 2026, s. 2",
+  "cess": "Finance Act 2026, s. 2",
+  "salaryStd": "16(ia)",
+  "profTax": "16(iii)",
+  "hra": "10(13A)",
+  "house": "22 to 24",
+  "houseInterest": "24(b)",
+  "houseNew": "115BAC(2)",
+  "business": "28",
+  "fno": "43(5)(d)",
+  "intraday": "43(5), 28 Expl. 2",
+  "presumptive": "44AD, 44ADA, 44AE",
+  "goods": "44AE",
+  "books": "44AA",
+  "audit": "44AB",
+  "partnerPay": "40(b)",
+  "gains": "45, 48",
+  "stcgEquity": "111A",
+  "ltcgEquity": "112A",
+  "ltcgOther": "112",
+  "landOption": "112(1), proviso",
+  "debtFund": "50AA",
+  "grandfather": "55(2)(ac)",
+  "buyback": "2(22)(f), 46A",
+  "ex54": "54",
+  "ex54EC": "54EC",
+  "ex54F": "54F",
+  "lottery": "115BB",
+  "onlineGame": "115BBJ",
+  "crypto": "115BBH",
+  "unexplained": "115BBE",
+  "other": "56",
+  "dividend": "56, 57",
+  "familyPension": "57(iia)",
+  "agri": "Finance Act 2026, s. 2",
+  "setoffSame": "70",
+  "setoffOther": "71",
+  "cfHouse": "71B",
+  "cfCapital": "74",
+  "cfBusiness": "72",
+  "cfSpeculation": "73",
+  "lossReturn": "80",
+  "c80": "80C",
+  "nps1b": "80CCD(1B)",
+  "npsEmployer": "80CCD(2)",
+  "d80": "80D",
+  "dd80": "80DD",
+  "ddb80": "80DDB",
+  "e80": "80E",
+  "ee80": "80EE",
+  "eea80": "80EEA",
+  "eeb80": "80EEB",
+  "g80": "80G",
+  "gg80": "80GG",
+  "ggc80": "80GGC",
+  "tta80": "80TTA",
+  "ttb80": "80TTB",
+  "u80": "80U",
+  "relief89": "89",
+  "relief90": "90, 91",
+  "advLiable": "208",
+  "advSenior": "207(2)",
+  "advInstalments": "211",
+  "intA": "234A",
+  "intB": "234B",
+  "intC": "234C",
+  "lateFee": "234F",
+  "return": "139",
+  "updatedReturn": "139(8A), 140B",
+  "company22": "115BAA",
+  "company15": "115BAB",
+  "mat": "115JB",
+  "rural": "2(14)(iii)"
+ },
+ "sources": [
+  {
+   "title": "Tax rates for FY 2025-26",
+   "by": "Income Tax Department",
+   "url": "https://www.incometaxindia.gov.in/w/%E2%80%8Btax-rates-2"
+  },
+  {
+   "title": "Individuals with business income, AY 2026-27",
+   "by": "Income Tax e-filing portal",
+   "url": "https://www.incometax.gov.in/iec/foportal/help/individual-business-profession"
+  },
+  {
+   "title": "Circular 7/2026: later dates for audit cases",
+   "by": "CBDT",
+   "url": "https://incometaxindia.gov.in/documents/d/guest/circular-7-2026-pdf"
+  },
+  {
+   "title": "Finance Act, 2026",
+   "by": "Income Tax Department",
+   "url": "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1"
+  },
+  {
+   "title": "Cost Inflation Index",
+   "by": "Income Tax Department",
+   "url": "https://www.incometaxindia.gov.in/w/cost-inflation-index"
+  },
+  {
+   "title": "STT, stamp duty and other levies",
+   "by": "NSE",
+   "url": "https://nseindia.com/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
+  }
+ ],
+ "notes": [
+  {
+   "key": "belated",
+   "text": "A return not filed yet can still go in as a belated return until 31 December 2026. A filed return can be revised until 31 March 2027, with a fee after 31 December 2026."
+  },
+  {
+   "key": "auditdate",
+   "text": "For audit cases the audit report was due by 21 October 2026 and the return by 21 November 2026 (Circular 7/2026)."
+  },
+  {
+   "key": "buyback",
+   "text": "Buyback money from 1 October 2024 to 31 March 2026 is dividend income; the cost of the shares becomes a capital loss."
+  },
+  {
+   "key": "dividend",
+   "text": "Interest on money borrowed to buy shares can be deducted from dividends, up to 20% of the dividend."
+  },
+  {
+   "key": "loss",
+   "text": "A trading loss alone does not force a tax audit for this year."
+  },
+  {
+   "key": "carry",
+   "text": "Business and capital losses can be carried forward only if the return was filed by its due date."
+  }
+ ],
+ "gifts": {
+  "free": 50000
+ },
+ "tds": {
+  "rentMonth": 50000,
+  "rentPct": 2
+ },
+ "changes": []
+}
