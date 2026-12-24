@@ -1,0 +1,46 @@
+# Once a day: compares the rules with the Income Tax Department's own pages and follows the text of the Act. A changed
+# figure goes into the rules by itself. A change of another kind is reported as an issue for a person.
+name: Rules check
+on:
+  schedule:
+    - cron: "40 1 * * *"          # 7:10 in the morning in India
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency: { group: check, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 22 }
+      - name: Notices come as PDF
+        run: command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -qqy poppler-utils >/dev/null; } || true
+      - name: Compare
+        id: c
+        run: node check.mjs . --rules rules --write
+      - name: Keep the result
+        env: { CHANGED: "${{ steps.c.outputs.changed }}", TITLE: "${{ steps.c.outputs.title }}" }
+        run: |
+          git config user.name "SNQ Tax rules check"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules status.json law.json
+          if [ "$CHANGED" = true ]; then M="$TITLE"; else M="Checked on $(TZ=Asia/Kolkata date +%F)"; fi
+          git commit -qm "$M" && { git push -q || { git pull -q --rebase && git push -q; }; }
+      - name: Stay switched on
+        if: always()
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/check.yml/enable" --silent || true          # GitHub stops a timed check after 60 quiet days
+      - name: Tell a person
+        if: steps.c.outputs.look == 'true'
+        env: { WHY: "${{ steps.c.outputs.why }}" }
+        run: |
+          T="Rules need a look"
+          N=$(gh issue list --state open --search "$T in:title" --json number -q '.[0].number')
+          B="$(date -u +%F): $WHY"
+          if [ -n "$N" ]; then
+            gh issue view "$N" --json comments,body -q '.body + ([.comments[].body] | join("\n"))' | grep -qF "$WHY" || gh issue comment "$N" --body "$B"
+          else gh issue create --title "$T" --body "$B"; fi
