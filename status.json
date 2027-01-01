@@ -2,8 +2,8 @@
  "schema": 1,
  "ok": true,
  "year": "2026-27",
- "checked": "2026-12-31T08:35:52.516Z",
- "tried": "2026-12-31T08:35:52.516Z",
+ "checked": "2027-01-01T08:54:15.609Z",
+ "tried": "2027-01-01T08:54:15.609Z",
  "message": "8 figures compared for Tax Year 2026-27.",
  "facts": [
   {
@@ -231,7 +231,7 @@
   }
  ],
  "law": {
-  "on": "2026-12-31",
+  "on": "2027-01-01",
   "read": 62,
   "first": false,
   "edition": "2026",
